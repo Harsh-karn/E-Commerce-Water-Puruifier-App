@@ -26,7 +26,7 @@
       "dimensions": "410 x 260 x 520 mm"
     },
     "imagePrompt": "sleek matte black and cyan digital countertop RO water purifier appliance with glowing TDS display on clean white studio background, commercial product photography",
-    "imageUrl": "https://image.pollinations.ai/prompt/sleek%20matte%20black%20and%20cyan%20digital%20countertop%20RO%20water%20purifier%20appliance%20with%20glowing%20TDS%20display%20on%20clean%20white%20studio%20background%2C%20commercial%20product%20photography?width=768&height=768&nologo=true&seed=1000",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134592/califnco/products/cal-pur-001.jpg",
     "isFeatured": true,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -58,7 +58,7 @@
       "dimensions": "390 x 240 x 490 mm"
     },
     "imagePrompt": "modern white and silver wall mounted RO water purifier with blue water level indicator on minimalist white studio background, studio product shot",
-    "imageUrl": "https://image.pollinations.ai/prompt/modern%20white%20and%20silver%20wall%20mounted%20RO%20water%20purifier%20with%20blue%20water%20level%20indicator%20on%20minimalist%20white%20studio%20background%2C%20studio%20product%20shot?width=768&height=768&nologo=true&seed=1001",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134597/califnco/products/cal-pur-002.jpg",
     "isFeatured": true,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -122,7 +122,7 @@
       "dimensions": "350 x 220 x 450 mm"
     },
     "imagePrompt": "minimalist white and sky blue UV UF water purifier sleek modern appliance isolated on clean white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/minimalist%20white%20and%20sky%20blue%20UV%20UF%20water%20purifier%20sleek%20modern%20appliance%20isolated%20on%20clean%20white%20studio%20background?width=768&height=768&nologo=true&seed=1003",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134607/califnco/products/cal-pur-004.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -186,7 +186,7 @@
       "dimensions": "240 x 380 x 430 mm"
     },
     "imagePrompt": "modern countertop instant hot and cold smart RO water purifier black glass touch panel on white studio background, commercial photography",
-    "imageUrl": "https://image.pollinations.ai/prompt/modern%20countertop%20instant%20hot%20and%20cold%20smart%20RO%20water%20purifier%20black%20glass%20touch%20panel%20on%20white%20studio%20background%2C%20commercial%20photography?width=768&height=768&nologo=true&seed=1005",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134614/califnco/products/cal-pur-006.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -250,7 +250,7 @@
       "dimensions": "405 x 265 x 530 mm"
     },
     "imagePrompt": "premium brushed stainless steel and matte charcoal domestic RO water purifier with digital indicator on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/premium%20brushed%20stainless%20steel%20and%20matte%20charcoal%20domestic%20RO%20water%20purifier%20with%20digital%20indicator%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1007",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134620/califnco/products/cal-pur-008.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1188,7 +1188,7 @@
       "dimensions": "255 x 55 mm"
     },
     "imagePrompt": "translucent alkaline copper mineral water filter cartridge showing ceramic and copper balls inside white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/translucent%20alkaline%20copper%20mineral%20water%20filter%20cartridge%20showing%20ceramic%20and%20copper%20balls%20inside%20white%20background?width=768&height=768&nologo=true&seed=1038",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134644/califnco/products/cal-flt-004.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1412,7 +1412,7 @@
       "warranty": "1 Year"
     },
     "imagePrompt": "black sealed 24V 2.5A RO water purifier SMPS power adapter with wire leads on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/black%20sealed%2024V%202.5A%20RO%20water%20purifier%20SMPS%20power%20adapter%20with%20wire%20leads%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1046",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134653/califnco/products/cal-spr-002.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1549,7 +1549,7 @@
       "power": "24V DC / 3A Max"
     },
     "imagePrompt": "white vertical water purifier float switch sensor with wire connector on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/white%20vertical%20water%20purifier%20float%20switch%20sensor%20with%20wire%20connector%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1051",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134661/califnco/products/cal-spr-007.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1630,7 +1630,7 @@
       "capacity": "24 Pieces + Clips"
     },
     "imagePrompt": "assortment of white and blue 1/4 inch RO quick connect push fit elbows tees unions and flow restrictor in organizer box white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/assortment%20of%20white%20and%20blue%201%2F4%20inch%20RO%20quick%20connect%20push%20fit%20elbows%20tees%20unions%20and%20flow%20restrictor%20in%20organizer%20box%20white%20background?width=768&height=768&nologo=true&seed=1054",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134670/califnco/products/cal-spr-010.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"

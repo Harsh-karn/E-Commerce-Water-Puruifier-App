@@ -12,6 +12,7 @@ import { useTheme } from '../../store/ThemeContext';
 import { useAuth } from '../../store/AuthContext';
 import { SERVICE_TYPES } from '../../constants/catalog';
 import { createServiceBooking, subscribeUserBookings } from '../../services/orders';
+import { dispatchCustomerNotifications } from '../../services/notifications';
 import { GeoSuggestion } from '../../services/geoapify';
 import { ServiceBooking, ServiceType } from '../../types/models';
 import { GlassCard } from '../../components/ui/GlassCard';
@@ -81,6 +82,17 @@ export default function ServicesScreen() {
       });
 
       setIssueDescription('');
+      await dispatchCustomerNotifications({
+        userId: user.uid,
+        email: user.email,
+        name: user.name,
+        phone: user.phone || '+91 9876543210',
+        title: `Service Booking ${created.bookingNumber}`,
+        body: `Technician visit scheduled for ${preferredDate} (${preferredSlot}).`,
+        type: 'service',
+        relatedId: created.id,
+      });
+
       Alert.alert(
         'Service Booked',
         `Booking ${created.bookingNumber} created and synced with the Admin Service Desk.`

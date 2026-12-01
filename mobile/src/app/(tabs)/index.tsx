@@ -49,6 +49,12 @@ export default function HomeScreen() {
             tone={isApprovedDealer ? 'success' : 'primary'}
           />
           <TouchableOpacity
+            onPress={() => router.push('/notifications')}
+            style={[styles.iconBtn, { backgroundColor: colors.surface, borderColor: colors.border }]}
+          >
+            <Ionicons name="notifications-outline" size={18} color={colors.text} />
+          </TouchableOpacity>
+          <TouchableOpacity
             onPress={toggleTheme}
             style={[styles.iconBtn, { backgroundColor: colors.surface, borderColor: colors.border }]}
           >

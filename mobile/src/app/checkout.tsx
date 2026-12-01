@@ -13,6 +13,7 @@ import { useTheme } from '../store/ThemeContext';
 import { useAuth } from '../store/AuthContext';
 import { useCart } from '../store/CartContext';
 import { createOrder } from '../services/orders';
+import { dispatchCustomerNotifications } from '../services/notifications';
 import { GeoSuggestion } from '../services/geoapify';
 import { GlassCard } from '../components/ui/GlassCard';
 import { AppInput } from '../components/ui/AppInput';
@@ -127,6 +128,17 @@ export default function CheckoutScreen() {
         await consumeReferralCredit(referralDiscount);
       }
       clearCart();
+
+      await dispatchCustomerNotifications({
+        userId: user.uid,
+        email: user.email,
+        name: recipientName.trim(),
+        phone: phone.trim(),
+        title: `Order ${created.orderNumber} Confirmed`,
+        body: `Your Califnco order of ₹${total.toLocaleString('en-IN')} is placed (Payment: ${paymentId}).`,
+        type: 'order',
+        relatedId: created.id,
+      });
 
       Alert.alert(
         'Order Confirmed!',

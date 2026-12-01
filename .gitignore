@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Expo / React Native
+mobile/.expo/
+mobile/dist/
+mobile/web-build/
+mobile/android/
+mobile/ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+metro-health-check*
+
+# Next.js / Vercel
+admin/.next/
+admin/out/
+admin/.vercel/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+mobile/.env
+admin/.env
+admin/.env.local
+automation/.env
+firebase-service-account.json
+google-services.json
+GoogleService-Info.plist
+*-firebase-adminsdk-*.json
+
+# Docker / Automation runtime data
+automation/n8n_data/
+automation/waha_sessions/
+
+# Logs & OS
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+*.log

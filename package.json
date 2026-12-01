@@ -1,0 +1,16 @@
+{
+  "name": "califnco-water-purifier-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Califnco E-Commerce Water Purifier App (Customer, Dealer, Admin, AI Automation)",
+  "scripts": {
+    "mobile:start": "npm --prefix mobile start",
+    "mobile:android": "npm --prefix mobile run android",
+    "admin:dev": "npm --prefix admin run dev",
+    "admin:build": "npm --prefix admin run build",
+    "seed:catalog": "node scripts/seed-firestore.mjs",
+    "export:sheets": "node scripts/export-sheets-csv.mjs",
+    "automation:up": "docker compose -f automation/docker-compose.yml up -d",
+    "automation:down": "docker compose -f automation/docker-compose.yml down"
+  }
+}

@@ -27,6 +27,16 @@
       "expo-router",
       "expo-image",
       "expo-notifications"
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "a05877f2-054d-444a-8644-e828db15aa5f"
+      }
+    }
   }
 }

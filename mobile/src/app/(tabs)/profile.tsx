@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import {
   View,
   Text,
@@ -15,16 +15,32 @@ import { useAuth } from '../../store/AuthContext';
 import { GlassCard } from '../../components/ui/GlassCard';
 import { Badge } from '../../components/ui/Badge';
 import { AppButton } from '../../components/ui/AppButton';
+import { OsmMapPickerModal } from '../../components/OsmMapPickerModal';
+import { GeoSuggestion } from '../../services/geoapify';
 import { RADIUS } from '../../theme/tokens';
 
 export default function ProfileScreen() {
   const { colors, mode, toggleTheme } = useTheme();
-  const { user, isApprovedDealer, isLiveFirebase, signOut } = useAuth();
+  const { user, isApprovedDealer, isLiveFirebase, saveAddress, signOut } = useAuth();
+  const [mapOpen, setMapOpen] = useState(false);
 
   const shareReferral = async () => {
     if (!user) return;
     await Share.share({
       message: `Join Califnco Aqua for smart RO water purifiers & get ₹500 off with my referral code: ${user.referralCode}`,
+    });
+  };
+
+  const handleAddAddress = async (geo: GeoSuggestion) => {
+    await saveAddress({
+      id: `addr-${Date.now()}`,
+      label: user?.addresses?.length ? `Address ${user.addresses.length + 1}` : 'Primary',
+      formattedAddress: geo.formatted,
+      city: geo.city,
+      state: geo.state,
+      pincode: geo.pincode,
+      lat: geo.lat,
+      lng: geo.lng,
     });
   };
 
@@ -44,6 +60,9 @@ export default function ProfileScreen() {
         <View style={{ flex: 1, gap: 4 }}>
           <Text style={[styles.name, { color: colors.text }]}>{user?.name}</Text>
           <Text style={{ color: colors.textSecondary, fontSize: 13 }}>{user?.email}</Text>
+          {user?.phone ? (
+            <Text style={{ color: colors.textMuted, fontSize: 12 }}>{user.phone}</Text>
+          ) : null}
           <View style={{ flexDirection: 'row', gap: 8, marginTop: 4 }}>
             <Badge
               label={isApprovedDealer ? 'Approved Dealer' : user?.role || 'customer'}
@@ -88,6 +107,45 @@ export default function ProfileScreen() {
         </View>
       </GlassCard>
 
+      {/* Saved Addresses */}
+      <GlassCard style={{ gap: 10 }}>
+        <View style={styles.rowBetween}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+            <Ionicons name="location-outline" size={18} color={colors.primary} />
+            <Text style={[styles.cardTitle, { color: colors.text }]}>
+              Saved Addresses ({user?.addresses?.length || 0})
+            </Text>
+          </View>
+          <TouchableOpacity onPress={() => setMapOpen(true)}>
+            <Text style={{ color: colors.primary, fontSize: 12, fontWeight: '700' }}>
+              + Add on Map
+            </Text>
+          </TouchableOpacity>
+        </View>
+        {user?.addresses?.length ? (
+          user.addresses.slice(0, 3).map((addr) => (
+            <View
+              key={addr.id}
+              style={[
+                styles.addrItem,
+                { backgroundColor: colors.surfaceAlt, borderColor: colors.border },
+              ]}
+            >
+              <Text style={{ color: colors.primary, fontSize: 11, fontWeight: '700' }}>
+                {addr.label}
+              </Text>
+              <Text numberOfLines={2} style={{ color: colors.text, fontSize: 12 }}>
+                {addr.formattedAddress}
+              </Text>
+            </View>
+          ))
+        ) : (
+          <Text style={{ color: colors.textMuted, fontSize: 12 }}>
+            No saved address yet. Tap "+ Add on Map" to pin your location.
+          </Text>
+        )}
+      </GlassCard>
+
       {/* Menu Links */}
       <GlassCard padded={false}>
         <TouchableOpacity
@@ -105,6 +163,15 @@ export default function ProfileScreen() {
         >
           <Ionicons name="construct-outline" size={20} color={colors.primary} />
           <Text style={[styles.menuLabel, { color: colors.text }]}>Service Bookings</Text>
+          <Ionicons name="chevron-forward" size={18} color={colors.textMuted} />
+        </TouchableOpacity>
+
+        <TouchableOpacity
+          onPress={() => router.push('/notifications')}
+          style={[styles.menuItem, { borderBottomColor: colors.border }]}
+        >
+          <Ionicons name="notifications-outline" size={20} color={colors.primary} />
+          <Text style={[styles.menuLabel, { color: colors.text }]}>Push & Alert Inbox</Text>
           <Ionicons name="chevron-forward" size={18} color={colors.textMuted} />
         </TouchableOpacity>
 
@@ -130,6 +197,12 @@ export default function ProfileScreen() {
           await signOut();
           router.replace('/(auth)/login');
         }}
+      />
+
+      <OsmMapPickerModal
+        visible={mapOpen}
+        onSelect={handleAddAddress}
+        onClose={() => setMapOpen(false)}
       />
     </ScrollView>
   );
@@ -160,6 +233,12 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   refCode: { fontSize: 17, fontWeight: '800', letterSpacing: 1.5 },
+  addrItem: {
+    padding: 10,
+    borderRadius: RADIUS.sm,
+    borderWidth: 1,
+    gap: 3,
+  },
   menuItem: {
     flexDirection: 'row',
     alignItems: 'center',

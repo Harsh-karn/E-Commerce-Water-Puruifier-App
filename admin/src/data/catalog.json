@@ -26,7 +26,7 @@
       "dimensions": "410 x 260 x 520 mm"
     },
     "imagePrompt": "sleek matte black and cyan digital countertop RO water purifier appliance with glowing TDS display on clean white studio background, commercial product photography",
-    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134592/califnco/products/cal-pur-001.jpg",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796198247/califnco/products/cal-pur-001_studio.jpg",
     "isFeatured": true,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -122,7 +122,7 @@
       "dimensions": "350 x 220 x 450 mm"
     },
     "imagePrompt": "minimalist white and sky blue UV UF water purifier sleek modern appliance isolated on clean white studio background",
-    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134607/califnco/products/cal-pur-004.jpg",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796198250/califnco/products/cal-pur-004_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -170,7 +170,7 @@
     "stock": 22,
     "rating": 4.8,
     "reviewCount": 112,
-    "description": "Countertop smart RO purifier featuring 3-second instant heating (45°C, 80°C, 95°C) with child safety lock.",
+    "description": "Countertop smart RO purifier featuring 3-second instant heating (45\u00b0C, 80\u00b0C, 95\u00b0C) with child safety lock.",
     "highlights": [
       "3-Sec Instant Heating",
       "4 Temperature Presets",
@@ -740,7 +740,7 @@
     ],
     "specs": {
       "technology": "DC Micro Diaphragm Pump",
-      "capacity": "Fits 5L–20L Cans",
+      "capacity": "Fits 5L\u201320L Cans",
       "flowRate": "1.6 LPM",
       "warranty": "6 Months",
       "power": "5V USB-C",
@@ -823,7 +823,7 @@
     "stock": 165,
     "rating": 4.7,
     "reviewCount": 204,
-    "description": "Whisper-quiet (<42 dB) 75 GPD domestic RO booster pump with built-in bypass valve for 50–80 GPD membranes.",
+    "description": "Whisper-quiet (<42 dB) 75 GPD domestic RO booster pump with built-in bypass valve for 50\u201380 GPD membranes.",
     "highlights": [
       "Ultra-Quiet <42 dB Operation",
       "Sealed Ball-Bearing Motor",
@@ -853,7 +853,7 @@
     "stock": 58,
     "rating": 4.9,
     "reviewCount": 117,
-    "description": "High-flow 300 GPD 24V/36V commercial booster pump engineered for 25–50 LPH RO systems.",
+    "description": "High-flow 300 GPD 24V/36V commercial booster pump engineered for 25\u201350 LPH RO systems.",
     "highlights": [
       "Supports Dual 150 GPD or 300 GPD Membrane",
       "3/8\" Quick-Connect Ports",
@@ -921,7 +921,7 @@
     ],
     "specs": {
       "technology": "AC Rotary Vane Pump",
-      "flowRate": "180–250 LPH",
+      "flowRate": "180\u2013250 LPH",
       "power": "230V AC / 180W",
       "warranty": "1 Year",
       "dimensions": "280 x 150 x 165 mm"
@@ -943,7 +943,7 @@
     "stock": 12,
     "rating": 4.8,
     "reviewCount": 31,
-    "description": "SS 304 multistage centrifugal high-pressure pump designed for 250–500 LPH commercial RO plants.",
+    "description": "SS 304 multistage centrifugal high-pressure pump designed for 250\u2013500 LPH commercial RO plants.",
     "highlights": [
       "SS 304 Impellers & Wetted Parts",
       "Up to 180 PSI Operating Head",
@@ -951,7 +951,7 @@
     ],
     "specs": {
       "technology": "Vertical Multistage Centrifugal",
-      "flowRate": "500–1000 LPH",
+      "flowRate": "500\u20131000 LPH",
       "power": "230V AC / 0.75 HP",
       "warranty": "1 Year",
       "dimensions": "220 x 220 x 480 mm"
@@ -975,7 +975,7 @@
     "reviewCount": 44,
     "description": "Electromagnetic solenoid chemical dosing pump with adjustable stroke frequency for RO anti-scalant & chlorine dosing.",
     "highlights": [
-      "Adjustable 10–100% Stroke Rate",
+      "Adjustable 10\u2013100% Stroke Rate",
       "PTFE Diaphragm & PVDF Head",
       "Includes Foot Valve & Injection Valve"
     ],
@@ -1099,7 +1099,7 @@
     ],
     "specs": {
       "technology": "1812 Thin Film Composite RO",
-      "flowRate": "80 GPD (12–15 LPH)",
+      "flowRate": "80 GPD (12\u201315 LPH)",
       "tdsRange": "Up to 2500 ppm",
       "dimensions": "298 x 45 mm"
     },
@@ -1112,7 +1112,7 @@
   {
     "id": "cal-flt-002",
     "sku": "CAL-FLT-002",
-    "name": "Califnco Spun PP Sediment Cartridge 10\" (5 Micron) — Pack of 4",
+    "name": "Califnco Spun PP Sediment Cartridge 10\" (5 Micron) \u2014 Pack of 4",
     "category": "filters",
     "retailPrice": 599,
     "dealerPrice": 310,
@@ -1178,7 +1178,7 @@
     "reviewCount": 312,
     "description": "Post-RO wellness cartridge combining natural bio-ceramics, active copper beads, calcium/magnesium balls, and silver carbon.",
     "highlights": [
-      "Balances pH to 8.0–9.0",
+      "Balances pH to 8.0\u20139.0",
       "Adds Ca, Mg, Cu & K Minerals",
       "Improves Sweet Crisp Taste"
     ],
@@ -1324,7 +1324,7 @@
     ],
     "specs": {
       "technology": "Polyphosphate Siliphos Media",
-      "capacity": "500g (6–9 Months)"
+      "capacity": "500g (6\u20139 Months)"
     },
     "imagePrompt": "clear transparent polyphosphate antiscalant balls in a clean refill pouch and jar on white background",
     "imageUrl": "https://image.pollinations.ai/prompt/clear%20transparent%20polyphosphate%20antiscalant%20balls%20in%20a%20clean%20refill%20pouch%20and%20jar%20on%20white%20background?width=768&height=768&nologo=true&seed=1043",
@@ -1371,15 +1371,15 @@
     "stock": 340,
     "rating": 4.8,
     "reviewCount": 412,
-    "description": "Factory-calibrated 0–9990 ppm digital TDS tester with ATC (Automatic Temperature Compensation) and backlit LCD.",
+    "description": "Factory-calibrated 0\u20139990 ppm digital TDS tester with ATC (Automatic Temperature Compensation) and backlit LCD.",
     "highlights": [
-      "±2% High Accuracy Titanium Probe",
+      "\u00b12% High Accuracy Titanium Probe",
       "Hold & Auto-Off Function",
       "Leather Carry Pouch Included"
     ],
     "specs": {
       "technology": "Titanium Alloy Dual Electrode",
-      "tdsRange": "0–9990 ppm",
+      "tdsRange": "0\u20139990 ppm",
       "power": "CR2032 Battery",
       "dimensions": "154 x 30 x 14 mm"
     },
@@ -1408,7 +1408,7 @@
     ],
     "specs": {
       "technology": "Isolated Switching Power Supply",
-      "power": "90–300V AC → 24V DC 2.5A",
+      "power": "90\u2013300V AC \u2192 24V DC 2.5A",
       "warranty": "1 Year"
     },
     "imagePrompt": "black sealed 24V 2.5A RO water purifier SMPS power adapter with wire leads on white studio background",

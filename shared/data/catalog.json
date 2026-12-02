@@ -170,7 +170,7 @@
     "stock": 22,
     "rating": 4.8,
     "reviewCount": 112,
-    "description": "Countertop smart RO purifier featuring 3-second instant heating (45\u00b0C, 80\u00b0C, 95\u00b0C) with child safety lock.",
+    "description": "Countertop smart RO purifier featuring 3-second instant heating (45°C, 80°C, 95°C) with child safety lock.",
     "highlights": [
       "3-Sec Instant Heating",
       "4 Temperature Presets",
@@ -314,7 +314,7 @@
       "dimensions": "165 x 390 x 460 mm"
     },
     "imagePrompt": "ultra slim pearl white and cyan countertop RO water purifier modern minimalist kitchen appliance white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/ultra%20slim%20pearl%20white%20and%20cyan%20countertop%20RO%20water%20purifier%20modern%20minimalist%20kitchen%20appliance%20white%20studio%20background?width=768&height=768&nologo=true&seed=1009",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204502/califnco/products/cal-pur-010_studio.png",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -346,7 +346,7 @@
       "dimensions": "420 x 280 x 545 mm"
     },
     "imagePrompt": "sleek rose gold and white 15L wall mount RO water purifier with clear water window on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/sleek%20rose%20gold%20and%20white%2015L%20wall%20mount%20RO%20water%20purifier%20with%20clear%20water%20window%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1010",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204540/califnco/products/cal-pur-011_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -378,7 +378,7 @@
       "dimensions": "385 x 250 x 500 mm"
     },
     "imagePrompt": "futuristic matte obsidian smart WiFi RO water purifier with glowing cyan LED ring on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/futuristic%20matte%20obsidian%20smart%20WiFi%20RO%20water%20purifier%20with%20glowing%20cyan%20LED%20ring%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1011",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204545/califnco/products/cal-pur-012_studio.jpg",
     "isFeatured": true,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -410,7 +410,7 @@
       "dimensions": "410 x 260 x 505 mm"
     },
     "imagePrompt": "modern dual tap white and metallic grey kitchen RO water purifier isolated on white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/modern%20dual%20tap%20white%20and%20metallic%20grey%20kitchen%20RO%20water%20purifier%20isolated%20on%20white%20background?width=768&height=768&nologo=true&seed=1012",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204548/califnco/products/cal-pur-013_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -442,7 +442,7 @@
       "dimensions": "370 x 230 x 470 mm"
     },
     "imagePrompt": "clean white compact 7L wall mounted RO water purifier with blue accent strip on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/clean%20white%20compact%207L%20wall%20mounted%20RO%20water%20purifier%20with%20blue%20accent%20strip%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1013",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204552/califnco/products/cal-pur-014_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -474,7 +474,7 @@
       "dimensions": "440 x 280 x 580 mm"
     },
     "imagePrompt": "laboratory grade white and blue RO deionizer water system with clear DI resin cartridge on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/laboratory%20grade%20white%20and%20blue%20RO%20deionizer%20water%20system%20with%20clear%20DI%20resin%20cartridge%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1014",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204557/califnco/products/cal-pur-015_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -535,7 +535,7 @@
       "dimensions": "310 x 320 x 980 mm"
     },
     "imagePrompt": "white and silver floor standing top load hot and cold water dispenser with bottom cabinet on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/white%20and%20silver%20floor%20standing%20top%20load%20hot%20and%20cold%20water%20dispenser%20with%20bottom%20cabinet%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1016",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204560/califnco/products/cal-dis-002_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -565,7 +565,7 @@
       "dimensions": "280 x 300 x 440 mm"
     },
     "imagePrompt": "compact white tabletop countertop hot and cold water dispenser with two taps on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/compact%20white%20tabletop%20countertop%20hot%20and%20cold%20water%20dispenser%20with%20two%20taps%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1017",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204563/califnco/products/cal-dis-003_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -596,7 +596,7 @@
       "dimensions": "340 x 370 x 1120 mm"
     },
     "imagePrompt": "premium tall silver and black bottleless POU water dispenser with digital touch panel on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/premium%20tall%20silver%20and%20black%20bottleless%20POU%20water%20dispenser%20with%20digital%20touch%20panel%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1018",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204567/califnco/products/cal-dis-004_studio.jpg",
     "isFeatured": true,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -626,7 +626,7 @@
       "dimensions": "440 x 440 x 1180 mm"
     },
     "imagePrompt": "heavy duty commercial stainless steel 40L drinking water cooler with two push taps on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/heavy%20duty%20commercial%20stainless%20steel%2040L%20drinking%20water%20cooler%20with%20two%20push%20taps%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1019",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204570/califnco/products/cal-dis-005_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -656,7 +656,7 @@
       "dimensions": "560 x 520 x 1320 mm"
     },
     "imagePrompt": "commercial stainless steel 80L water cooler with integrated RO purifier cabinet on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/commercial%20stainless%20steel%2080L%20water%20cooler%20with%20integrated%20RO%20purifier%20cabinet%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1020",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204574/califnco/products/cal-dis-006_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -686,7 +686,7 @@
       "dimensions": "320 x 340 x 1010 mm"
     },
     "imagePrompt": "metallic charcoal floor standing water dispenser with lower mini fridge compartment on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/metallic%20charcoal%20floor%20standing%20water%20dispenser%20with%20lower%20mini%20fridge%20compartment%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1021",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204577/califnco/products/cal-dis-007_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -716,7 +716,7 @@
       "dimensions": "310 x 350 x 1050 mm"
     },
     "imagePrompt": "sleek white and cyan touchless infrared sensor standing water dispenser modern medical aesthetic white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/sleek%20white%20and%20cyan%20touchless%20infrared%20sensor%20standing%20water%20dispenser%20modern%20medical%20aesthetic%20white%20background?width=768&height=768&nologo=true&seed=1022",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204581/califnco/products/cal-dis-008_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -740,14 +740,14 @@
     ],
     "specs": {
       "technology": "DC Micro Diaphragm Pump",
-      "capacity": "Fits 5L\u201320L Cans",
+      "capacity": "Fits 5L–20L Cans",
       "flowRate": "1.6 LPM",
       "warranty": "6 Months",
       "power": "5V USB-C",
       "dimensions": "75 x 135 mm"
     },
     "imagePrompt": "minimalist matte black and chrome USB automatic water dispenser pump mounted on clear 20L bottle neck white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/minimalist%20matte%20black%20and%20chrome%20USB%20automatic%20water%20dispenser%20pump%20mounted%20on%20clear%2020L%20bottle%20neck%20white%20background?width=768&height=768&nologo=true&seed=1023",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204584/califnco/products/cal-dis-009_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -777,7 +777,7 @@
       "dimensions": "280 x 280 x 460 mm"
     },
     "imagePrompt": "modern white glazed ceramic water crock dispenser with stainless steel tap on bamboo stand white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/modern%20white%20glazed%20ceramic%20water%20crock%20dispenser%20with%20stainless%20steel%20tap%20on%20bamboo%20stand%20white%20studio%20background?width=768&height=768&nologo=true&seed=1024",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204588/califnco/products/cal-dis-010_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -807,7 +807,7 @@
       "dimensions": "175 x 100 x 95 mm"
     },
     "imagePrompt": "black and silver 100 GPD domestic RO booster diaphragm pump with brass fittings isolated on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/black%20and%20silver%20100%20GPD%20domestic%20RO%20booster%20diaphragm%20pump%20with%20brass%20fittings%20isolated%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1025",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204592/califnco/products/cal-pmp-001_studio.jpg",
     "isFeatured": true,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -823,7 +823,7 @@
     "stock": 165,
     "rating": 4.7,
     "reviewCount": 204,
-    "description": "Whisper-quiet (<42 dB) 75 GPD domestic RO booster pump with built-in bypass valve for 50\u201380 GPD membranes.",
+    "description": "Whisper-quiet (<42 dB) 75 GPD domestic RO booster pump with built-in bypass valve for 50–80 GPD membranes.",
     "highlights": [
       "Ultra-Quiet <42 dB Operation",
       "Sealed Ball-Bearing Motor",
@@ -837,7 +837,7 @@
       "dimensions": "170 x 95 x 90 mm"
     },
     "imagePrompt": "compact black cylinder 75 GPD RO water purifier booster pump with elbow connectors on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/compact%20black%20cylinder%2075%20GPD%20RO%20water%20purifier%20booster%20pump%20with%20elbow%20connectors%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1026",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204597/califnco/products/cal-pmp-002_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -853,7 +853,7 @@
     "stock": 58,
     "rating": 4.9,
     "reviewCount": 117,
-    "description": "High-flow 300 GPD 24V/36V commercial booster pump engineered for 25\u201350 LPH RO systems.",
+    "description": "High-flow 300 GPD 24V/36V commercial booster pump engineered for 25–50 LPH RO systems.",
     "highlights": [
       "Supports Dual 150 GPD or 300 GPD Membrane",
       "3/8\" Quick-Connect Ports",
@@ -867,7 +867,7 @@
       "dimensions": "205 x 110 x 105 mm"
     },
     "imagePrompt": "heavy duty matte black 300 GPD commercial RO booster pump with 3/8 ports on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/heavy%20duty%20matte%20black%20300%20GPD%20commercial%20RO%20booster%20pump%20with%203%2F8%20ports%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1027",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204600/califnco/products/cal-pmp-003_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -897,7 +897,7 @@
       "dimensions": "220 x 115 x 110 mm"
     },
     "imagePrompt": "commercial 400 GPD RO booster pump paired with power adapter kit on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/commercial%20400%20GPD%20RO%20booster%20pump%20paired%20with%20power%20adapter%20kit%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1028",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204604/califnco/products/cal-pmp-004_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -921,13 +921,13 @@
     ],
     "specs": {
       "technology": "AC Rotary Vane Pump",
-      "flowRate": "180\u2013250 LPH",
+      "flowRate": "180–250 LPH",
       "power": "230V AC / 180W",
       "warranty": "1 Year",
       "dimensions": "280 x 150 x 165 mm"
     },
     "imagePrompt": "industrial electric motor coupled with brass rotary vane water pump head for commercial RO plant white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/industrial%20electric%20motor%20coupled%20with%20brass%20rotary%20vane%20water%20pump%20head%20for%20commercial%20RO%20plant%20white%20background?width=768&height=768&nologo=true&seed=1029",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204607/califnco/products/cal-pmp-005_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -943,7 +943,7 @@
     "stock": 12,
     "rating": 4.8,
     "reviewCount": 31,
-    "description": "SS 304 multistage centrifugal high-pressure pump designed for 250\u2013500 LPH commercial RO plants.",
+    "description": "SS 304 multistage centrifugal high-pressure pump designed for 250–500 LPH commercial RO plants.",
     "highlights": [
       "SS 304 Impellers & Wetted Parts",
       "Up to 180 PSI Operating Head",
@@ -951,13 +951,13 @@
     ],
     "specs": {
       "technology": "Vertical Multistage Centrifugal",
-      "flowRate": "500\u20131000 LPH",
+      "flowRate": "500–1000 LPH",
       "power": "230V AC / 0.75 HP",
       "warranty": "1 Year",
       "dimensions": "220 x 220 x 480 mm"
     },
     "imagePrompt": "vertical stainless steel multistage centrifugal RO high pressure pump on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/vertical%20stainless%20steel%20multistage%20centrifugal%20RO%20high%20pressure%20pump%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1030",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204611/califnco/products/cal-pmp-006_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -975,7 +975,7 @@
     "reviewCount": 44,
     "description": "Electromagnetic solenoid chemical dosing pump with adjustable stroke frequency for RO anti-scalant & chlorine dosing.",
     "highlights": [
-      "Adjustable 10\u2013100% Stroke Rate",
+      "Adjustable 10–100% Stroke Rate",
       "PTFE Diaphragm & PVDF Head",
       "Includes Foot Valve & Injection Valve"
     ],
@@ -987,7 +987,7 @@
       "dimensions": "160 x 110 x 150 mm"
     },
     "imagePrompt": "compact blue and black chemical antiscalant dosing pump with control knob and tubing on white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/compact%20blue%20and%20black%20chemical%20antiscalant%20dosing%20pump%20with%20control%20knob%20and%20tubing%20on%20white%20background?width=768&height=768&nologo=true&seed=1031",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204614/califnco/products/cal-pmp-007_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1017,7 +1017,7 @@
       "dimensions": "185 x 135 x 140 mm"
     },
     "imagePrompt": "compact red or cyan inline domestic water pressure booster pump with brass flow switch on white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/compact%20red%20or%20cyan%20inline%20domestic%20water%20pressure%20booster%20pump%20with%20brass%20flow%20switch%20on%20white%20background?width=768&height=768&nologo=true&seed=1032",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204623/califnco/products/cal-pmp-008_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1047,7 +1047,7 @@
       "dimensions": "140 x 85 x 80 mm"
     },
     "imagePrompt": "small black 24V DC water transfer feed pump with quick connect ports on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/small%20black%2024V%20DC%20water%20transfer%20feed%20pump%20with%20quick%20connect%20ports%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1033",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204627/califnco/products/cal-pmp-009_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1075,7 +1075,7 @@
       "dimensions": "95 x 95 x 48 mm"
     },
     "imagePrompt": "black RO booster pump head replacement assembly with 3 screw holes and diaphragm kit on white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/black%20RO%20booster%20pump%20head%20replacement%20assembly%20with%203%20screw%20holes%20and%20diaphragm%20kit%20on%20white%20background?width=768&height=768&nologo=true&seed=1034",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204631/califnco/products/cal-pmp-010_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1099,12 +1099,12 @@
     ],
     "specs": {
       "technology": "1812 Thin Film Composite RO",
-      "flowRate": "80 GPD (12\u201315 LPH)",
+      "flowRate": "80 GPD (12–15 LPH)",
       "tdsRange": "Up to 2500 ppm",
       "dimensions": "298 x 45 mm"
     },
     "imagePrompt": "blue wrapped 1812 80 GPD RO membrane cartridge for water purifier isolated on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/blue%20wrapped%201812%2080%20GPD%20RO%20membrane%20cartridge%20for%20water%20purifier%20isolated%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1035",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204634/califnco/products/cal-flt-001_studio.jpg",
     "isFeatured": true,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1112,7 +1112,7 @@
   {
     "id": "cal-flt-002",
     "sku": "CAL-FLT-002",
-    "name": "Califnco Spun PP Sediment Cartridge 10\" (5 Micron) \u2014 Pack of 4",
+    "name": "Califnco Spun PP Sediment Cartridge 10\" (5 Micron) — Pack of 4",
     "category": "filters",
     "retailPrice": 599,
     "dealerPrice": 310,
@@ -1132,7 +1132,7 @@
       "dimensions": "254 x 63 mm"
     },
     "imagePrompt": "pack of four clean white 10 inch polypropylene spun sediment filter cartridges on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/pack%20of%20four%20clean%20white%2010%20inch%20polypropylene%20spun%20sediment%20filter%20cartridges%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1036",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204638/califnco/products/cal-flt-002_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1160,7 +1160,7 @@
       "dimensions": "255 x 52 mm"
     },
     "imagePrompt": "pair of white sealed inline sediment and carbon water filter cartridges with quick connect fittings white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/pair%20of%20white%20sealed%20inline%20sediment%20and%20carbon%20water%20filter%20cartridges%20with%20quick%20connect%20fittings%20white%20background?width=768&height=768&nologo=true&seed=1037",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204642/califnco/products/cal-flt-003_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1178,7 +1178,7 @@
     "reviewCount": 312,
     "description": "Post-RO wellness cartridge combining natural bio-ceramics, active copper beads, calcium/magnesium balls, and silver carbon.",
     "highlights": [
-      "Balances pH to 8.0\u20139.0",
+      "Balances pH to 8.0–9.0",
       "Adds Ca, Mg, Cu & K Minerals",
       "Improves Sweet Crisp Taste"
     ],
@@ -1188,7 +1188,7 @@
       "dimensions": "255 x 55 mm"
     },
     "imagePrompt": "translucent alkaline copper mineral water filter cartridge showing ceramic and copper balls inside white background",
-    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134644/califnco/products/cal-flt-004.jpg",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204839/califnco/products/cal-flt-004_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1215,7 +1215,7 @@
       "capacity": "1 Year / 6,000 Litres"
     },
     "imagePrompt": "complete 6 piece RO water purifier filter replacement kit arranged neatly on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/complete%206%20piece%20RO%20water%20purifier%20filter%20replacement%20kit%20arranged%20neatly%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1039",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204844/califnco/products/cal-flt-005_studio.jpg",
     "isFeatured": true,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1243,7 +1243,7 @@
       "dimensions": "255 x 50 mm"
     },
     "imagePrompt": "white cylindrical inline ultrafiltration UF membrane cartridge for water purifier on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/white%20cylindrical%20inline%20ultrafiltration%20UF%20membrane%20cartridge%20for%20water%20purifier%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1040",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204848/califnco/products/cal-flt-006_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1271,7 +1271,7 @@
       "dimensions": "254 x 70 mm"
     },
     "imagePrompt": "black carbon block 10 inch water filter cartridge with blue end caps and white netting on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/black%20carbon%20block%2010%20inch%20water%20filter%20cartridge%20with%20blue%20end%20caps%20and%20white%20netting%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1041",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204852/califnco/products/cal-flt-007_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1300,7 +1300,7 @@
       "dimensions": "1016 x 99 mm"
     },
     "imagePrompt": "large industrial white FRP 4040 RO membrane element for commercial water plant isolated on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/large%20industrial%20white%20FRP%204040%20RO%20membrane%20element%20for%20commercial%20water%20plant%20isolated%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1042",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204856/califnco/products/cal-flt-008_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1324,10 +1324,10 @@
     ],
     "specs": {
       "technology": "Polyphosphate Siliphos Media",
-      "capacity": "500g (6\u20139 Months)"
+      "capacity": "500g (6–9 Months)"
     },
     "imagePrompt": "clear transparent polyphosphate antiscalant balls in a clean refill pouch and jar on white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/clear%20transparent%20polyphosphate%20antiscalant%20balls%20in%20a%20clean%20refill%20pouch%20and%20jar%20on%20white%20background?width=768&height=768&nologo=true&seed=1043",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204860/califnco/products/cal-flt-009_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1355,7 +1355,7 @@
       "dimensions": "580 x 185 mm"
     },
     "imagePrompt": "large 20 inch blue big blue whole house water filter housing with wrench and white cartridge on white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/large%2020%20inch%20blue%20big%20blue%20whole%20house%20water%20filter%20housing%20with%20wrench%20and%20white%20cartridge%20on%20white%20background?width=768&height=768&nologo=true&seed=1044",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204869/califnco/products/cal-flt-010_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1371,20 +1371,20 @@
     "stock": 340,
     "rating": 4.8,
     "reviewCount": 412,
-    "description": "Factory-calibrated 0\u20139990 ppm digital TDS tester with ATC (Automatic Temperature Compensation) and backlit LCD.",
+    "description": "Factory-calibrated 0–9990 ppm digital TDS tester with ATC (Automatic Temperature Compensation) and backlit LCD.",
     "highlights": [
-      "\u00b12% High Accuracy Titanium Probe",
+      "±2% High Accuracy Titanium Probe",
       "Hold & Auto-Off Function",
       "Leather Carry Pouch Included"
     ],
     "specs": {
       "technology": "Titanium Alloy Dual Electrode",
-      "tdsRange": "0\u20139990 ppm",
+      "tdsRange": "0–9990 ppm",
       "power": "CR2032 Battery",
       "dimensions": "154 x 30 x 14 mm"
     },
     "imagePrompt": "sleek white and blue digital pocket water TDS tester pen showing 042 ppm on LCD screen white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/sleek%20white%20and%20blue%20digital%20pocket%20water%20TDS%20tester%20pen%20showing%20042%20ppm%20on%20LCD%20screen%20white%20studio%20background?width=768&height=768&nologo=true&seed=1045",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204874/califnco/products/cal-spr-001_studio.jpg",
     "isFeatured": true,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1408,11 +1408,11 @@
     ],
     "specs": {
       "technology": "Isolated Switching Power Supply",
-      "power": "90\u2013300V AC \u2192 24V DC 2.5A",
+      "power": "90–300V AC → 24V DC 2.5A",
       "warranty": "1 Year"
     },
     "imagePrompt": "black sealed 24V 2.5A RO water purifier SMPS power adapter with wire leads on white studio background",
-    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134653/califnco/products/cal-spr-002.jpg",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204877/califnco/products/cal-spr-002_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1440,7 +1440,7 @@
       "warranty": "6 Months"
     },
     "imagePrompt": "white and blue 24V DC water purifier solenoid valve with 1/4 push fit ports and wire leads white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/white%20and%20blue%2024V%20DC%20water%20purifier%20solenoid%20valve%20with%201%2F4%20push%20fit%20ports%20and%20wire%20leads%20white%20background?width=768&height=768&nologo=true&seed=1047",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204881/califnco/products/cal-spr-003_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1468,7 +1468,7 @@
       "power": "230V AC / 11W"
     },
     "imagePrompt": "stainless steel UV water sterilizer chamber with 11W UV quartz lamp and electronic ballast on white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/stainless%20steel%20UV%20water%20sterilizer%20chamber%20with%2011W%20UV%20quartz%20lamp%20and%20electronic%20ballast%20on%20white%20background?width=768&height=768&nologo=true&seed=1048",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204885/califnco/products/cal-spr-004_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1495,7 +1495,7 @@
       "dimensions": "20m x 6.35mm OD"
     },
     "imagePrompt": "neatly coiled white 1/4 inch RO water purifier tubing roll with blue pipe cutter on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/neatly%20coiled%20white%201%2F4%20inch%20RO%20water%20purifier%20tubing%20roll%20with%20blue%20pipe%20cutter%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1049",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204890/califnco/products/cal-spr-005_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1522,7 +1522,7 @@
       "dimensions": "310 x 68 mm"
     },
     "imagePrompt": "white 1812 RO membrane housing with plastic spanner wrench and quick connect elbows on white studio background",
-    "imageUrl": "https://image.pollinations.ai/prompt/white%201812%20RO%20membrane%20housing%20with%20plastic%20spanner%20wrench%20and%20quick%20connect%20elbows%20on%20white%20studio%20background?width=768&height=768&nologo=true&seed=1050",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204893/califnco/products/cal-spr-006_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1549,7 +1549,7 @@
       "power": "24V DC / 3A Max"
     },
     "imagePrompt": "white vertical water purifier float switch sensor with wire connector on white studio background",
-    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134661/califnco/products/cal-spr-007.jpg",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204897/califnco/products/cal-spr-007_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1576,7 +1576,7 @@
       "power": "24V DC"
     },
     "imagePrompt": "pair of white RO low pressure and high pressure cutoff switches with quick connect ports on white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/pair%20of%20white%20RO%20low%20pressure%20and%20high%20pressure%20cutoff%20switches%20with%20quick%20connect%20ports%20on%20white%20background?width=768&height=768&nologo=true&seed=1052",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204901/califnco/products/cal-spr-008_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1603,7 +1603,7 @@
       "dimensions": "300 x 115 mm"
     },
     "imagePrompt": "clear transparent 10 inch water pre-filter housing bowl with chrome brass diverter ball valve on white background",
-    "imageUrl": "https://image.pollinations.ai/prompt/clear%20transparent%2010%20inch%20water%20pre-filter%20housing%20bowl%20with%20chrome%20brass%20diverter%20ball%20valve%20on%20white%20background?width=768&height=768&nologo=true&seed=1053",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204910/califnco/products/cal-spr-009_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"
@@ -1630,7 +1630,7 @@
       "capacity": "24 Pieces + Clips"
     },
     "imagePrompt": "assortment of white and blue 1/4 inch RO quick connect push fit elbows tees unions and flow restrictor in organizer box white background",
-    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796134670/califnco/products/cal-spr-010.jpg",
+    "imageUrl": "https://res.cloudinary.com/cg9rncqp/image/upload/v1796204915/califnco/products/cal-spr-010_studio.jpg",
     "isFeatured": false,
     "isActive": true,
     "createdAt": "2026-12-01T05:30:00.000Z"

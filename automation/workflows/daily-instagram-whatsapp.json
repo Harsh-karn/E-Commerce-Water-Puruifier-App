@@ -78,13 +78,13 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://black-forest-labs-flux-1-schnell.hf.space/gradio_api/call/infer",
+        "url": "=https://api.cloudflare.com/client/v4/accounts/{{ $env.CF_ACCOUNT_ID }}/ai/run/@cf/black-forest-labs/flux-1-schnell",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
             {
               "name": "Authorization",
-              "value": "=Bearer {{ $env.HF_API_TOKEN }}"
+              "value": "=Bearer {{ $env.CF_API_TOKEN }}"
             },
             {
               "name": "Content-Type",
@@ -94,77 +94,23 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ data: [`Premium editorial lifestyle commercial photography of ${$('Pick 1 Unposted Product').item.json.name}, ${$('Pick 1 Unposted Product').item.json.image_prompt}, sparkling pure water droplet accents, clean modern kitchen setting, 4k studio lighting`, 0, true, 1024, 1024, 4] }) }}"
+        "jsonBody": "={{ JSON.stringify({ prompt: `Premium editorial commercial lifestyle photography of ${$('Pick 1 Unposted Product').item.json.name}, ${$('Pick 1 Unposted Product').item.json.image_prompt}, sparkling pure water droplet accents, clean modern kitchen setting, 4k studio lighting`, steps: 4 }) }}"
       },
-      "id": "hf-space-call",
-      "name": "Start FLUX.1-schnell Job (HF Space)",
+      "id": "cf-image-gen",
+      "name": "AI Product Image (Cloudflare FLUX.1-schnell)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [680, 420]
     },
     {
       "parameters": {
-        "method": "GET",
-        "url": "=https://black-forest-labs-flux-1-schnell.hf.space/gradio_api/call/infer/{{ $json.event_id }}",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Authorization",
-              "value": "=Bearer {{ $env.HF_API_TOKEN }}"
-            }
-          ]
-        },
-        "options": {
-          "response": {
-            "response": {
-              "responseFormat": "text"
-            }
-          }
-        }
+        "jsCode": "const b64 = $input.first().json.result?.image;\nif (!b64) throw new Error('Cloudflare AI image missing');\nconst buf = Buffer.from(b64, 'base64');\nreturn [{ json: { ok: true }, binary: { data: await this.helpers.prepareBinaryData(buf, 'product.png', 'image/png') } }];"
       },
-      "id": "hf-space-result",
-      "name": "Fetch Generated Image URL",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.2,
-      "position": [900, 420]
-    },
-    {
-      "parameters": {
-        "jsCode": "const raw = $input.first().json.data || JSON.stringify($input.first().json);\nconst match = raw.match(/https:\\/\\/[^\\s\"']+\\.(?:webp|png|jpg|jpeg)/);\nif (!match) throw new Error('No image URL found in HF Space response');\nreturn [{ json: { generatedFileUrl: match[0] } }];"
-      },
-      "id": "extract-img-url",
-      "name": "Extract Image URL",
+      "id": "cf-b64-to-file",
+      "name": "Prepare Image Binary",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [1100, 420]
-    },
-    {
-      "parameters": {
-        "method": "GET",
-        "url": "={{ $json.generatedFileUrl }}",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Authorization",
-              "value": "=Bearer {{ $env.HF_API_TOKEN }}"
-            }
-          ]
-        },
-        "options": {
-          "response": {
-            "response": {
-              "responseFormat": "file"
-            }
-          }
-        }
-      },
-      "id": "download-hf-file",
-      "name": "Download Generated Image",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.2,
-      "position": [1300, 420]
+      "position": [920, 420]
     },
     {
       "parameters": {
@@ -190,7 +136,7 @@
       "name": "Upload Image to Cloudinary",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [1500, 420]
+      "position": [1140, 420]
     },
     {
       "parameters": {
@@ -200,7 +146,7 @@
       "name": "Combine Caption & Image URL",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [1720, 300]
+      "position": [1380, 300]
     },
     {
       "parameters": {
@@ -228,7 +174,7 @@
       "name": "IG Create Media Container",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [1940, 180]
+      "position": [1620, 180]
     },
     {
       "parameters": {
@@ -239,7 +185,7 @@
       "name": "Wait for Media Processing",
       "type": "n8n-nodes-base.wait",
       "typeVersion": 1.1,
-      "position": [2160, 180]
+      "position": [1840, 180]
     },
     {
       "parameters": {
@@ -263,7 +209,7 @@
       "name": "IG Publish Post",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [2380, 180]
+      "position": [2060, 180]
     },
     {
       "parameters": {
@@ -290,7 +236,7 @@
       "name": "Post WhatsApp Status (WAHA Bonus)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [1940, 420]
+      "position": [1620, 420]
     },
     {
       "parameters": {
@@ -320,7 +266,7 @@
       "name": "Mark Product Posted in Sheet",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [2600, 180]
+      "position": [2280, 180]
     }
   ],
   "connections": {
@@ -331,23 +277,17 @@
       "main": [
         [
           { "node": "AI Caption + Hashtags (Groq)", "type": "main", "index": 0 },
-          { "node": "Start FLUX.1-schnell Job (HF Space)", "type": "main", "index": 0 }
+          { "node": "AI Product Image (Cloudflare FLUX.1-schnell)", "type": "main", "index": 0 }
         ]
       ]
     },
     "AI Caption + Hashtags (Groq)": {
       "main": [[{ "node": "Combine Caption & Image URL", "type": "main", "index": 0 }]]
     },
-    "Start FLUX.1-schnell Job (HF Space)": {
-      "main": [[{ "node": "Fetch Generated Image URL", "type": "main", "index": 0 }]]
+    "AI Product Image (Cloudflare FLUX.1-schnell)": {
+      "main": [[{ "node": "Prepare Image Binary", "type": "main", "index": 0 }]]
     },
-    "Fetch Generated Image URL": {
-      "main": [[{ "node": "Extract Image URL", "type": "main", "index": 0 }]]
-    },
-    "Extract Image URL": {
-      "main": [[{ "node": "Download Generated Image", "type": "main", "index": 0 }]]
-    },
-    "Download Generated Image": {
+    "Prepare Image Binary": {
       "main": [[{ "node": "Upload Image to Cloudinary", "type": "main", "index": 0 }]]
     },
     "Upload Image to Cloudinary": {

@@ -69,7 +69,7 @@ async function generateCloudflare(prompt) {
         Authorization: `Bearer ${CF_API_TOKEN}`,
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ prompt, num_steps: 4 }),
+      body: JSON.stringify({ prompt, steps: 4 }),
     }
   );
   if (!res.ok) {
@@ -190,37 +190,42 @@ for (let i = 0; i < products.length; i++) {
   const prompt = `Crisp commercial e-commerce studio product photograph of ${p.name}, ${p.imagePrompt}, centered on pure clean white studio background, sharp focus, zero text overlays, zero watermarks`;
   console.log(`[${i + 1}/${products.length}] Generating ${p.sku} (${p.name})...`);
 
-  const generated =
-    (await generateTogether(prompt, 1000 + i)) ||
-    (await generateCloudflare(prompt)) ||
-    (await generateGemini(prompt)) ||
-    (await generateHfSpace(prompt, 1000 + i));
+  try {
+    const generated =
+      (await generateTogether(prompt, 1000 + i)) ||
+      (await generateCloudflare(prompt)) ||
+      (await generateGemini(prompt)) ||
+      (await generateHfSpace(prompt, 1000 + i));
 
-  if (!generated) {
-    console.warn(`  No provider succeeded for ${p.sku}`);
-    continue;
-  }
+    if (!generated) {
+      console.warn(`  No provider succeeded for ${p.sku}`);
+      continue;
+    }
 
-  const blob = new Blob([generated.buf], { type: generated.mime });
-  const form = new FormData();
-  form.append('file', blob, `${p.id}.${generated.ext}`);
-  form.append('upload_preset', UPLOAD_PRESET);
-  form.append('public_id', `califnco/products/${p.id}_studio`);
+    const blob = new Blob([generated.buf], { type: generated.mime });
+    const form = new FormData();
+    form.append('file', blob, `${p.id}.${generated.ext}`);
+    form.append('upload_preset', UPLOAD_PRESET);
+    form.append('public_id', `califnco/products/${p.id}_studio`);
 
-  const upRes = await fetch(cloudEndpoint, { method: 'POST', body: form });
-  if (!upRes.ok) {
-    console.warn(`  Cloudinary failed (${upRes.status}): ${await upRes.text()}`);
-    continue;
-  }
+    const upRes = await fetch(cloudEndpoint, { method: 'POST', body: form });
+    if (!upRes.ok) {
+      console.warn(`  Cloudinary failed (${upRes.status}): ${await upRes.text()}`);
+      continue;
+    }
 
-  const upData = await upRes.json();
-  if (upData.secure_url) {
-    p.imageUrl = upData.secure_url;
-    updated++;
-    fs.writeFileSync(sharedPath, JSON.stringify(products, null, 2), 'utf8');
-    fs.writeFileSync(mobilePath, JSON.stringify(products, null, 2), 'utf8');
-    fs.writeFileSync(adminPath, JSON.stringify(products, null, 2), 'utf8');
-    console.log(`  Uploaded -> ${upData.secure_url}`);
+    const upData = await upRes.json();
+    if (upData.secure_url) {
+      p.imageUrl = upData.secure_url;
+      updated++;
+      fs.writeFileSync(sharedPath, JSON.stringify(products, null, 2), 'utf8');
+      fs.writeFileSync(mobilePath, JSON.stringify(products, null, 2), 'utf8');
+      fs.writeFileSync(adminPath, JSON.stringify(products, null, 2), 'utf8');
+      console.log(`  Uploaded -> ${upData.secure_url}`);
+    }
+  } catch (err) {
+    console.warn(`  Transient error on ${p.sku}: ${err?.message || err}`);
+    await sleep(1500);
   }
 
   await sleep(700);

@@ -6,7 +6,7 @@ Automates posting **1 new water purifier product daily** to **Instagram** (manda
 1. **Schedule Trigger** (`0 9 * * *` IST) wakes `n8n` every morning.
 2. **Google Sheets** reads the next row from `sheets-template.csv` where `posted = FALSE`.
 3. **Groq API (`llama-3.3-70b-versatile`)** (or Gemini free tier) writes a product-specific caption + 12 hashtags.
-4. **Hugging Face Inference API (`FLUX.1-schnell`)** generates a studio-quality promo image. *(Zero-cost fallback: Pollinations.ai URL if HF rate-limits).*
+4. **Hugging Face Space (`black-forest-labs/FLUX.1-schnell` ZeroGPU Gradio API)** generates a studio-quality promo image. *(Zero-cost alternative documented because `router.huggingface.co/hf-inference` deprecated free `FLUX.1-schnell` and `fal-ai` now requires prepaid credits).*
 5. **Cloudinary** hosts the generated image at a public `https://` URL.
 6. **Meta Graph API** creates & publishes the Instagram post.
 7. **WAHA (Docker)** posts the same image + caption to WhatsApp Status (secondary number).

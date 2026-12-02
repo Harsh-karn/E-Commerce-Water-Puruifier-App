@@ -73,12 +73,12 @@
       "name": "AI Caption + Hashtags (Groq)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [680, 200]
+      "position": [680, 180]
     },
     {
       "parameters": {
         "method": "POST",
-        "url": "https://router.huggingface.co/hf-inference/models/black-forest-labs/FLUX.1-schnell",
+        "url": "https://black-forest-labs-flux-1-schnell.hf.space/gradio_api/call/infer",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -94,7 +94,64 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ inputs: `Premium editorial lifestyle commercial photography of ${$('Pick 1 Unposted Product').item.json.name}, ${$('Pick 1 Unposted Product').item.json.image_prompt}, sparkling pure water droplet accents, clean modern kitchen setting, 4k studio lighting` }) }}",
+        "jsonBody": "={{ JSON.stringify({ data: [`Premium editorial lifestyle commercial photography of ${$('Pick 1 Unposted Product').item.json.name}, ${$('Pick 1 Unposted Product').item.json.image_prompt}, sparkling pure water droplet accents, clean modern kitchen setting, 4k studio lighting`, 0, true, 1024, 1024, 4] }) }}"
+      },
+      "id": "hf-space-call",
+      "name": "Start FLUX.1-schnell Job (HF Space)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [680, 420]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=https://black-forest-labs-flux-1-schnell.hf.space/gradio_api/call/infer/{{ $json.event_id }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.HF_API_TOKEN }}"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "hf-space-result",
+      "name": "Fetch Generated Image URL",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [900, 420]
+    },
+    {
+      "parameters": {
+        "jsCode": "const raw = $input.first().json.data || JSON.stringify($input.first().json);\nconst match = raw.match(/https:\\/\\/[^\\s\"']+\\.(?:webp|png|jpg|jpeg)/);\nif (!match) throw new Error('No image URL found in HF Space response');\nreturn [{ json: { generatedFileUrl: match[0] } }];"
+      },
+      "id": "extract-img-url",
+      "name": "Extract Image URL",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1100, 420]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $json.generatedFileUrl }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.HF_API_TOKEN }}"
+            }
+          ]
+        },
         "options": {
           "response": {
             "response": {
@@ -103,11 +160,11 @@
           }
         }
       },
-      "id": "hf-image",
-      "name": "AI Product Image (Hugging Face)",
+      "id": "download-hf-file",
+      "name": "Download Generated Image",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [680, 420]
+      "position": [1300, 420]
     },
     {
       "parameters": {
@@ -133,7 +190,7 @@
       "name": "Upload Image to Cloudinary",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [920, 420]
+      "position": [1500, 420]
     },
     {
       "parameters": {
@@ -143,7 +200,7 @@
       "name": "Combine Caption & Image URL",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [1160, 300]
+      "position": [1720, 300]
     },
     {
       "parameters": {
@@ -171,7 +228,7 @@
       "name": "IG Create Media Container",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [1400, 200]
+      "position": [1940, 180]
     },
     {
       "parameters": {
@@ -182,7 +239,7 @@
       "name": "Wait for Media Processing",
       "type": "n8n-nodes-base.wait",
       "typeVersion": 1.1,
-      "position": [1620, 200]
+      "position": [2160, 180]
     },
     {
       "parameters": {
@@ -206,7 +263,7 @@
       "name": "IG Publish Post",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [1840, 200]
+      "position": [2380, 180]
     },
     {
       "parameters": {
@@ -233,7 +290,7 @@
       "name": "Post WhatsApp Status (WAHA Bonus)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [1400, 420]
+      "position": [1940, 420]
     },
     {
       "parameters": {
@@ -263,7 +320,7 @@
       "name": "Mark Product Posted in Sheet",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [2080, 200]
+      "position": [2600, 180]
     }
   ],
   "connections": {
@@ -274,14 +331,23 @@
       "main": [
         [
           { "node": "AI Caption + Hashtags (Groq)", "type": "main", "index": 0 },
-          { "node": "AI Product Image (Hugging Face)", "type": "main", "index": 0 }
+          { "node": "Start FLUX.1-schnell Job (HF Space)", "type": "main", "index": 0 }
         ]
       ]
     },
     "AI Caption + Hashtags (Groq)": {
       "main": [[{ "node": "Combine Caption & Image URL", "type": "main", "index": 0 }]]
     },
-    "AI Product Image (Hugging Face)": {
+    "Start FLUX.1-schnell Job (HF Space)": {
+      "main": [[{ "node": "Fetch Generated Image URL", "type": "main", "index": 0 }]]
+    },
+    "Fetch Generated Image URL": {
+      "main": [[{ "node": "Extract Image URL", "type": "main", "index": 0 }]]
+    },
+    "Extract Image URL": {
+      "main": [[{ "node": "Download Generated Image", "type": "main", "index": 0 }]]
+    },
+    "Download Generated Image": {
       "main": [[{ "node": "Upload Image to Cloudinary", "type": "main", "index": 0 }]]
     },
     "Upload Image to Cloudinary": {

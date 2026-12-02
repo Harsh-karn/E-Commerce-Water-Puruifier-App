@@ -50,6 +50,16 @@
     },
     {
       "parameters": {
+        "maxItems": 1
+      },
+      "id": "limit-one",
+      "name": "Limit",
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [640, 300]
+    },
+    {
+      "parameters": {
         "method": "POST",
         "url": "https://api.groq.com/openai/v1/chat/completions",
         "sendHeaders": true,
@@ -73,7 +83,7 @@
       "name": "AI Caption + Hashtags (Groq)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [680, 180]
+      "position": [860, 300]
     },
     {
       "parameters": {
@@ -94,13 +104,13 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ prompt: `Premium editorial commercial lifestyle photography of ${$('Pick 1 Unposted Product').item.json.name}, ${$('Pick 1 Unposted Product').item.json.image_prompt}, sparkling pure water droplet accents, clean modern kitchen setting, 4k studio lighting`, steps: 4 }) }}"
+        "jsonBody": "={{ JSON.stringify({ prompt: `Premium editorial commercial lifestyle photography of ${$('Limit').first().json.name}, ${$('Limit').first().json.image_prompt}, sparkling pure water droplet accents, clean modern kitchen setting, 4k studio lighting`, steps: 4 }) }}"
       },
       "id": "cf-image-gen",
       "name": "AI Product Image (Cloudflare FLUX.1-schnell)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [680, 420]
+      "position": [1080, 300]
     },
     {
       "parameters": {
@@ -110,7 +120,7 @@
       "name": "Prepare Image Binary",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [920, 420]
+      "position": [1300, 300]
     },
     {
       "parameters": {
@@ -136,17 +146,17 @@
       "name": "Upload Image to Cloudinary",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [1140, 420]
+      "position": [1520, 300]
     },
     {
       "parameters": {
-        "jsCode": "const caption = $('AI Caption + Hashtags (Groq)').first().json.choices[0].message.content;\nconst imageUrl = $('Upload Image to Cloudinary').first().json.secure_url;\nconst product = $('Pick 1 Unposted Product').first().json;\nreturn [{ json: { sku: product.sku, name: product.name, caption, imageUrl } }];"
+        "jsCode": "const caption = $('AI Caption + Hashtags (Groq)').first().json.choices[0].message.content;\nconst imageUrl = $('Upload Image to Cloudinary').first().json.secure_url;\nconst product = $('Limit').first().json;\nreturn [{ json: { sku: product.sku, name: product.name, caption, imageUrl } }];"
       },
       "id": "merge-payload",
       "name": "Combine Caption & Image URL",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
-      "position": [1380, 300]
+      "position": [1740, 300]
     },
     {
       "parameters": {
@@ -174,7 +184,7 @@
       "name": "IG Create Media Container",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [1620, 180]
+      "position": [1980, 180]
     },
     {
       "parameters": {
@@ -185,7 +195,7 @@
       "name": "Wait for Media Processing",
       "type": "n8n-nodes-base.wait",
       "typeVersion": 1.1,
-      "position": [1840, 180]
+      "position": [2200, 180]
     },
     {
       "parameters": {
@@ -209,7 +219,7 @@
       "name": "IG Publish Post",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [2060, 180]
+      "position": [2420, 180]
     },
     {
       "parameters": {
@@ -236,7 +246,7 @@
       "name": "Post WhatsApp Status (WAHA Bonus)",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
-      "position": [1620, 420]
+      "position": [1980, 420]
     },
     {
       "parameters": {
@@ -266,7 +276,7 @@
       "name": "Mark Product Posted in Sheet",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
-      "position": [2280, 180]
+      "position": [2640, 180]
     }
   ],
   "connections": {
@@ -274,15 +284,13 @@
       "main": [[{ "node": "Pick 1 Unposted Product", "type": "main", "index": 0 }]]
     },
     "Pick 1 Unposted Product": {
-      "main": [
-        [
-          { "node": "AI Caption + Hashtags (Groq)", "type": "main", "index": 0 },
-          { "node": "AI Product Image (Cloudflare FLUX.1-schnell)", "type": "main", "index": 0 }
-        ]
-      ]
+      "main": [[{ "node": "Limit", "type": "main", "index": 0 }]]
+    },
+    "Limit": {
+      "main": [[{ "node": "AI Caption + Hashtags (Groq)", "type": "main", "index": 0 }]]
     },
     "AI Caption + Hashtags (Groq)": {
-      "main": [[{ "node": "Combine Caption & Image URL", "type": "main", "index": 0 }]]
+      "main": [[{ "node": "AI Product Image (Cloudflare FLUX.1-schnell)", "type": "main", "index": 0 }]]
     },
     "AI Product Image (Cloudflare FLUX.1-schnell)": {
       "main": [[{ "node": "Prepare Image Binary", "type": "main", "index": 0 }]]
